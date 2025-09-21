@@ -1,6 +1,3 @@
-Got it 👍 Since your tool now includes **3 major features** (Calculator, Pattern Generator, Project Tracker), I’ll expand the README so it’s clear, structured, and appealing to both developers and crocheters.
-
-Here’s a solid **README.md draft** for your project:
 
 ---
 
@@ -36,3 +33,4 @@ Crochet Companion is an all-in-one tool for makers. It helps you **plan projects
 * Project history for reviewing progress and sharing.
 
 ---
+
