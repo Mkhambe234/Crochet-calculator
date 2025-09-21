@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crochet Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧶 Crochet Calculator</h1>
+            <p>Learning JavaScript through the art of crochet</p>
+        </header>
+
+        <!-- Part 1: Variables & Conditionals -->
+        <section>
+            <h2>Part 1: Yarn Weight Calculator</h2>
+            <input type="number" id="yarnWeight" placeholder="Enter yarn weight (1-6)" min="1" max="6">
+            <button onclick="checkYarnWeight()">Check Yarn Type</button>
+            <div id="yarnResult" class="result"></div>
+        </section>
+
+        <!-- Part 2: Functions -->
+        <section>
+            <h2>Part 2: Stitch Calculator</h2>
+            <input type="number" id="stitches" placeholder="Number of stitches">
+            <input type="number" id="rows" placeholder="Number of rows">
+            <button onclick="calculateProject()">Calculate Project</button>
+            <div id="projectResult" class="result"></div>
+        </section>
+
+        <!-- Part 3: Loops -->
+        <section>
+            <h2>Part 3: Pattern Generator</h2>
+            <input type="number" id="patternRows" placeholder="How many rows?" min="1" max="10">
+            <button onclick="generatePattern()">Generate Pattern</button>
+            <div id="patternResult" class="result"></div>
+        </section>
+
+        <!-- Part 4: DOM Manipulation -->
+        <section>
+            <h2>Part 4: Project Tracker</h2>
+            <button onclick="addProject()">Add New Project</button>
+            <button onclick="changeTheme()">Change Theme</button>
+            <ul id="projectList">
+                <li>Granny Square Blanket</li>
+            </ul>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
